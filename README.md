@@ -1,1 +1,1 @@
-Color Recognize Model
+Color Recognition Model
