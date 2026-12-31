@@ -1,0 +1,736 @@
+{
+  "tag": "test_orig",
+  "classes": [
+    "black",
+    "blue",
+    "brown",
+    "green",
+    "grey",
+    "orange",
+    "red",
+    "violet",
+    "white",
+    "yellow"
+  ],
+  "cm": [
+    [
+      72,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      74,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      57,
+      0,
+      0,
+      4,
+      5,
+      0,
+      0,
+      4
+    ],
+    [
+      1,
+      1,
+      0,
+      70,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      51,
+      0,
+      0,
+      0,
+      13,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      0,
+      54,
+      7,
+      0,
+      0,
+      11
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      4,
+      69,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      73,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      61,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      7,
+      1,
+      0,
+      0,
+      66
+    ]
+  ],
+  "overall_acc": 0.8790760869565217,
+  "per_class": {
+    "black": {
+      "N": 75,
+      "recall": 0.96,
+      "precision": 0.9,
+      "f1": 0.9290322580645162
+    },
+    "blue": {
+      "N": 75,
+      "recall": 0.9866666666666667,
+      "precision": 0.9736842105263158,
+      "f1": 0.9801324503311258
+    },
+    "brown": {
+      "N": 70,
+      "recall": 0.8142857142857143,
+      "precision": 0.9193548387096774,
+      "f1": 0.8636363636363636
+    },
+    "green": {
+      "N": 75,
+      "recall": 0.9333333333333333,
+      "precision": 0.9859154929577465,
+      "f1": 0.9589041095890412
+    },
+    "grey": {
+      "N": 70,
+      "recall": 0.7285714285714285,
+      "precision": 0.796875,
+      "f1": 0.7611940298507462
+    },
+    "orange": {
+      "N": 75,
+      "recall": 0.72,
+      "precision": 0.782608695652174,
+      "f1": 0.7499999999999999
+    },
+    "red": {
+      "N": 75,
+      "recall": 0.92,
+      "precision": 0.8313253012048193,
+      "f1": 0.8734177215189873
+    },
+    "violet": {
+      "N": 75,
+      "recall": 0.9733333333333334,
+      "precision": 1.0,
+      "f1": 0.9864864864864865
+    },
+    "white": {
+      "N": 71,
+      "recall": 0.8591549295774648,
+      "precision": 0.8243243243243243,
+      "f1": 0.8413793103448276
+    },
+    "yellow": {
+      "N": 75,
+      "recall": 0.88,
+      "precision": 0.7857142857142857,
+      "f1": 0.830188679245283
+    }
+  },
+  "wrong": [
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/green/green_309.png",
+      "true": "green",
+      "pred": "black",
+      "conf": 0.9907
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/red/red_7.png",
+      "true": "red",
+      "pred": "brown",
+      "conf": 0.9201
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/violet/violet_92.png",
+      "true": "violet",
+      "pred": "blue",
+      "conf": 0.9038
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_115.png",
+      "true": "orange",
+      "pred": "brown",
+      "conf": 0.8816
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/green/green_265.png",
+      "true": "green",
+      "pred": "yellow",
+      "conf": 0.8712
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_240.png",
+      "true": "orange",
+      "pred": "brown",
+      "conf": 0.8679
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_351.png",
+      "true": "orange",
+      "pred": "red",
+      "conf": 0.8604
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/green/green_278.png",
+      "true": "green",
+      "pred": "yellow",
+      "conf": 0.8346
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_206.png",
+      "true": "brown",
+      "pred": "orange",
+      "conf": 0.8188
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_479.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.8144
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_247.png",
+      "true": "orange",
+      "pred": "red",
+      "conf": 0.813
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_343.png",
+      "true": "grey",
+      "pred": "black",
+      "conf": 0.8038
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_250.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.7982
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/black/black_420.png",
+      "true": "black",
+      "pred": "grey",
+      "conf": 0.7682
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_333.png",
+      "true": "brown",
+      "pred": "yellow",
+      "conf": 0.7679
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_157.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.7657
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_476.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.764
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/green/green_253.png",
+      "true": "green",
+      "pred": "yellow",
+      "conf": 0.7449
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/blue/blue_33.png",
+      "true": "blue",
+      "pred": "green",
+      "conf": 0.7301
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_184.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.7283
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_164.png",
+      "true": "yellow",
+      "pred": "orange",
+      "conf": 0.725
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_58.png",
+      "true": "brown",
+      "pred": "red",
+      "conf": 0.7027
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_258.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.6971
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_366.png",
+      "true": "grey",
+      "pred": "black",
+      "conf": 0.6906
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_357.png",
+      "true": "yellow",
+      "pred": "orange",
+      "conf": 0.6818
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_179.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.6776
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_211.png",
+      "true": "brown",
+      "pred": "red",
+      "conf": 0.6696
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_70.png",
+      "true": "brown",
+      "pred": "red",
+      "conf": 0.6369
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/red/red_6.png",
+      "true": "red",
+      "pred": "black",
+      "conf": 0.6318
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_157.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.6309
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_264.png",
+      "true": "grey",
+      "pred": "black",
+      "conf": 0.6299
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/green/green_137.png",
+      "true": "green",
+      "pred": "blue",
+      "conf": 0.6292
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_100.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.6259
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_70.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.621
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_273.png",
+      "true": "yellow",
+      "pred": "orange",
+      "conf": 0.6152
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_106.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.6143
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_150.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.6138
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_415.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.6134
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_208.png",
+      "true": "brown",
+      "pred": "yellow",
+      "conf": 0.6111
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_159.png",
+      "true": "orange",
+      "pred": "red",
+      "conf": 0.609
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_356.png",
+      "true": "brown",
+      "pred": "yellow",
+      "conf": 0.6068
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_6.png",
+      "true": "orange",
+      "pred": "brown",
+      "conf": 0.6056
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/black/black_188.png",
+      "true": "black",
+      "pred": "grey",
+      "conf": 0.6042
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_8.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.5983
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_366.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.5966
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_269.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.5946
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_209.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.5898
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_308.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.5867
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_229.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.5853
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_246.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.5848
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_53.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.5833
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_351.png",
+      "true": "yellow",
+      "pred": "orange",
+      "conf": 0.5827
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_247.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.5794
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_62.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.5793
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_363.png",
+      "true": "grey",
+      "pred": "black",
+      "conf": 0.5767
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_9.png",
+      "true": "orange",
+      "pred": "red",
+      "conf": 0.5744
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/red/red_297.png",
+      "true": "red",
+      "pred": "orange",
+      "conf": 0.5738
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/violet/violet_373.png",
+      "true": "violet",
+      "pred": "red",
+      "conf": 0.5674
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/red/red_249.png",
+      "true": "red",
+      "pred": "orange",
+      "conf": 0.5669
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_261.png",
+      "true": "yellow",
+      "pred": "orange",
+      "conf": 0.5648
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_323.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.5632
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_430.png",
+      "true": "brown",
+      "pred": "red",
+      "conf": 0.5614
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_318.png",
+      "true": "brown",
+      "pred": "orange",
+      "conf": 0.5594
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_424.png",
+      "true": "yellow",
+      "pred": "orange",
+      "conf": 0.5479
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_429.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.5451
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_412.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.5425
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_172.png",
+      "true": "yellow",
+      "pred": "red",
+      "conf": 0.5376
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_112.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.5313
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_70.png",
+      "true": "orange",
+      "pred": "red",
+      "conf": 0.5313
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_24.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.5277
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_46.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.51
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/red/red_255.png",
+      "true": "red",
+      "pred": "orange",
+      "conf": 0.5091
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_350.png",
+      "true": "grey",
+      "pred": "black",
+      "conf": 0.5082
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_356.png",
+      "true": "yellow",
+      "pred": "orange",
+      "conf": 0.5066
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_315.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.4984
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_62.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.4925
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_496.png",
+      "true": "orange",
+      "pred": "red",
+      "conf": 0.4893
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/white/white_338.png",
+      "true": "white",
+      "pred": "grey",
+      "conf": 0.4835
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_268.png",
+      "true": "grey",
+      "pred": "white",
+      "conf": 0.4822
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/black/black_453.png",
+      "true": "black",
+      "pred": "grey",
+      "conf": 0.4794
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_54.png",
+      "true": "orange",
+      "pred": "yellow",
+      "conf": 0.4783
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_303.png",
+      "true": "brown",
+      "pred": "yellow",
+      "conf": 0.4756
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_223.png",
+      "true": "brown",
+      "pred": "red",
+      "conf": 0.4639
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/grey/grey_287.png",
+      "true": "grey",
+      "pred": "black",
+      "conf": 0.4412
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_73.png",
+      "true": "brown",
+      "pred": "orange",
+      "conf": 0.4389
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/red/red_158.png",
+      "true": "red",
+      "pred": "orange",
+      "conf": 0.4352
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/orange/orange_63.png",
+      "true": "orange",
+      "pred": "red",
+      "conf": 0.4144
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/brown/brown_72.png",
+      "true": "brown",
+      "pred": "orange",
+      "conf": 0.3578
+    },
+    {
+      "path": "/home/xiamu/git/deeplearning-project/color_recognition/src/data/test/yellow/yellow_323.png",
+      "true": "yellow",
+      "pred": "brown",
+      "conf": 0.3352
+    }
+  ]
+}
