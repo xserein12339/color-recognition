@@ -1,0 +1,107 @@
+# ========================
+# Python 通用
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ========================
+# 虚拟环境
+# ========================
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ========================
+# IDE / 编辑器
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# ========================
+# Jupyter Notebook
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# 测试与覆盖率
+# ========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# ========================
+# 数据文件（大文件，建议用 DVC / Git LFS 管理）
+# ========================
+data/raw/
+data/processed/
+data/*.csv
+data/*.json
+data/*.npz
+data/*.npy
+data/*.h5
+data/*.hdf5
+data/*.tar
+data/*.zip
+data/*.gz
+
+# ========================
+# 模型权重与检查点
+# ========================
+weights/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.pkl
+*.pickle
+*.joblib
+*.tflite
+*.onnx
+
+# ========================
+# 训练输出 / 日志
+# ========================
+outputs/
+logs/
+runs/
+tb_logs/
+*.log
+*.out
+*.err
+
+# ========================
+# 临时文件
+# ========================
+*.tmp
+*.bak
+*.cache
+.DS_Store
+Thumbs.db
